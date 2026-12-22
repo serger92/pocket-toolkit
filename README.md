@@ -455,4 +455,6 @@ Tested in Chrome on macOS. Safari, Firefox, Edge and mobile browsers have not be
 
 ## Licenses
 
-This project does not have a license yet, so its own code may be read but not reused. Third-party libraries and models keep their own licenses, listed in [`lib/LICENSES.txt`](lib/LICENSES.txt).
+The app's own code is released under the [MIT License](LICENSE).
+
+The third-party files in `lib/` and `ocr/` are not covered by it. They keep their own licenses (MIT, Apache-2.0 and LGPL-3.0), listed in [`lib/LICENSES.txt`](lib/LICENSES.txt).
