@@ -1,0 +1,858 @@
+{
+ "csv-json": [
+  "CSV ⇄ JSON Converter",
+  "CSV rows to a JSON array of objects, or JSON back to CSV"
+ ],
+ "csv-studio": [
+  "CSV Studio",
+  "View, sort, filter, profile, dedupe and export tabular data"
+ ],
+ "csv-sql": [
+  "CSV / JSON → SQL INSERT",
+  "CREATE TABLE and INSERT statements from CSV or JSON"
+ ],
+ "statistics": [
+  "Statistics Calculator",
+  "Mean, median, mode, standard deviation, quartiles and outliers"
+ ],
+ "mock-data": [
+  "Mock Data Generator",
+  "Synthetic users, orders and more as JSON, CSV, SQL or TypeScript"
+ ],
+ "yaml-json": [
+  "YAML → JSON",
+  "Convert simple YAML (maps, lists, scalars) to JSON"
+ ],
+ "color-picker": [
+  "Color Picker & Converter",
+  "Pick a color and convert between HEX, RGB, HSL, HSV and CMYK"
+ ],
+ "palette-generator": [
+  "Palette Generator",
+  "Color harmonies, tints, shades and a full 50–950 scale"
+ ],
+ "contrast-checker": [
+  "Contrast Checker",
+  "WCAG 2 contrast ratio for text and UI elements"
+ ],
+ "gradient-generator": [
+  "Gradient Generator",
+  "Linear, radial and conic CSS gradients with editable stops"
+ ],
+ "shadow-generator": [
+  "Box Shadow Generator",
+  "Layered CSS box-shadows with live preview"
+ ],
+ "border-radius": [
+  "Border Radius Generator",
+  "Per-corner border-radius CSS, including organic blob shapes"
+ ],
+ "css-units": [
+  "px ⇄ rem / em & clamp()",
+  "Convert pixel values to rem and build fluid clamp() sizes"
+ ],
+ "regex-tester": [
+  "Regex Tester",
+  "Live matching with highlights, capture groups and replace"
+ ],
+ "diff-checker": [
+  "Diff Checker",
+  "Compare two texts, JSON or code line by line"
+ ],
+ "json-formatter": [
+  "JSON Formatter & Validator",
+  "Beautify, minify, sort keys and find syntax errors with line and column"
+ ],
+ "json-tools": [
+  "JSON Toolbox",
+  "Flatten, unflatten, escape, unescape, to TypeScript, to YAML, schema"
+ ],
+ "jwt-decoder": [
+  "JWT Decoder",
+  "Decode header and claims, check expiry, verify HMAC signatures"
+ ],
+ "base64": [
+  "Base64 Encode / Decode",
+  "Text or files to Base64 and data URLs, UTF-8 safe"
+ ],
+ "url-tools": [
+  "URL Encode, Decode & Parse",
+  "Percent-encode text, decode URLs and see every part and parameter"
+ ],
+ "url-cleaner": [
+  "URL Cleaner",
+  "Strip utm_, fbclid, gclid and other tracking parameters from links"
+ ],
+ "html-entities": [
+  "HTML Entity Encode / Decode",
+  "Escape text as HTML entities, or turn &amp; back into characters"
+ ],
+ "hash-generator": [
+  "Hash Generator",
+  "SHA-1, SHA-256, SHA-384, SHA-512 and HMAC for text or files"
+ ],
+ "uuid-generator": [
+  "UUID & Nano ID Generator",
+  "UUID v4, time-ordered v7 and short URL-safe Nano IDs"
+ ],
+ "timestamp-converter": [
+  "Timestamp Converter",
+  "Unix seconds or milliseconds ⇄ ISO 8601, local and UTC dates"
+ ],
+ "number-base": [
+  "Number Base Converter",
+  "Binary, octal, decimal, hex and any base 2–36, with big integers"
+ ],
+ "text-encoders": [
+  "Text Encoders",
+  "Binary, hex, octal, Base32, Morse, ROT13, Unicode escapes"
+ ],
+ "subnet-calculator": [
+  "Subnet / CIDR Calculator",
+  "Network, broadcast, host range and mask for any IPv4 CIDR"
+ ],
+ "chmod-calculator": [
+  "chmod Calculator",
+  "Unix permissions as checkboxes, octal and symbolic notation"
+ ],
+ "cron-helper": [
+  "Cron Expression Helper",
+  "Explain a cron schedule in plain words and preview the next runs"
+ ],
+ "http-status": [
+  "HTTP Status Codes",
+  "Every common status code with its meaning"
+ ],
+ "code-minifier": [
+  "HTML / CSS Formatter & Minifier",
+  "Beautify or minify CSS and HTML"
+ ],
+ "code-playground": [
+  "HTML / CSS / JS Playground",
+  "Write code and see it run in a sandboxed frame"
+ ],
+ "gitignore": [
+  "Gitignore Generator",
+  "Combine templates for Node, Python, Go, Rust, IDEs and OSes"
+ ],
+ "scientific-calculator": [
+  "Scientific Calculator",
+  "Trig, logs, powers, roots, factorials, nCr, memory and history"
+ ],
+ "time-zone-converter": [
+  "Time Zone Converter & World Clock",
+  "Compare a moment across cities and time zones"
+ ],
+ "countdown": [
+  "Countdown to a Date",
+  "Live countdown to (or time since) any date"
+ ],
+ "pomodoro": [
+  "Pomodoro Timer",
+  "Focus and break rounds (25/5/15) with a sound"
+ ],
+ "barcode-generator": [
+  "Barcode Generator (EAN-13, UPC-A, EAN-8)",
+  "Retail barcodes with automatic check digit, as PNG or SVG"
+ ],
+ "random-color": [
+  "Random Color Generator",
+  "Random colors and palettes with HEX, RGB and HSL"
+ ],
+ "random-name": [
+  "Random Name & Username Generator",
+  "Made-up names, usernames and emails for testing"
+ ],
+ "pin-generator": [
+  "PIN Generator",
+  "Random numeric PINs, avoiding weak patterns"
+ ],
+ "type-scale": [
+  "Type Scale Generator",
+  "Modular typographic scale as CSS variables"
+ ],
+ "text-shadow": [
+  "Text Shadow Generator",
+  "Soft, glow, 3D, long and neo-brutal text shadows"
+ ],
+ "glassmorphism": [
+  "Glassmorphism Generator",
+  "Frosted-glass cards with backdrop blur"
+ ],
+ "neumorphism": [
+  "Neumorphism Generator",
+  "Soft UI surfaces: flat, concave, convex and pressed"
+ ],
+ "css-button": [
+  "CSS Button Generator",
+  "Solid, outline, soft, pill and neo-brutal buttons with hover states"
+ ],
+ "css-pattern": [
+  "CSS Pattern Generator",
+  "Dots, grids, stripes, checks, zigzags and waves as pure CSS backgrounds"
+ ],
+ "background-generator": [
+  "Mesh Gradient & Background Generator",
+  "Soft mesh gradients and grainy wallpapers as PNG at any size"
+ ],
+ "svg-tools": [
+  "SVG Optimizer, Viewer & to PNG",
+  "Minify SVG, strip editor metadata, preview safely and export PNG at any size"
+ ],
+ "color-blindness": [
+  "Color Blindness Simulator",
+  "Preview an image or palette as people with color vision deficiencies see it"
+ ],
+ "thread-splitter": [
+  "Thread Splitter",
+  "Split long text into numbered posts for X, Threads, Bluesky or Mastodon"
+ ],
+ "hashtag-formatter": [
+  "Hashtag Formatter",
+  "Turn words into clean, unique #CamelCase hashtags"
+ ],
+ "caption-formatter": [
+  "Caption & Line Break Formatter",
+  "Keep blank lines in Instagram and LinkedIn posts, tidy spacing and hashtags"
+ ],
+ "social-image-resizer": [
+  "Social Image Resizer",
+  "Fit a photo to any platform size: crop to fill or fit on a blurred background"
+ ],
+ "encrypt-file": [
+  "Encrypt / Decrypt File",
+  "Lock any file with a password (AES-256-GCM); open .enc files again"
+ ],
+ "exif-viewer": [
+  "EXIF Viewer & Remover",
+  "See what your photos reveal (camera, date, GPS) and save a clean copy"
+ ],
+ "zip-creator": [
+  "ZIP Creator",
+  "Bundle several files into one ZIP archive"
+ ],
+ "batch-rename": [
+  "Batch Rename Files",
+  "Rename many files with a pattern, then download them as a ZIP"
+ ],
+ "duplicate-files": [
+  "Duplicate File Finder & Folder Overview",
+  "Find identical files by content hash and see what types take up space"
+ ],
+ "hex-viewer": [
+  "Hex Viewer",
+  "Raw bytes of any file in hex and ASCII, with search and paging"
+ ],
+ "audio-effects": [
+  "Audio Volume, Speed & Effects",
+  "Change volume, normalize, reverse, speed up or slow down, mix to mono, add fades"
+ ],
+ "tone-generator": [
+  "Tone & Noise Generator",
+  "Sine, square, saw and triangle tones, sweeps, and white / pink / brown noise"
+ ],
+ "metronome": [
+  "Metronome",
+  "Accurate clicks with accents, 30–260 BPM, with tap tempo"
+ ],
+ "video-thumbnails": [
+  "Video Thumbnails Grid",
+  "A contact sheet of evenly spaced frames from a video"
+ ],
+ "voice-recorder": [
+  "Voice Recorder",
+  "Record audio from your microphone and save it"
+ ],
+ "curl-converter": [
+  "cURL Converter",
+  "Turn a cURL command into fetch, Axios, Python requests or HTTPie"
+ ],
+ "jwt-generator": [
+  "JWT Generator / Signer",
+  "Sign JWTs with HS256, HS384 or HS512 for testing"
+ ],
+ "git-helpers": [
+  "Conventional Commit & Branch Name Builder",
+  "Well-formed commit messages and clean branch names from a ticket"
+ ],
+ "semver": [
+  "SemVer Calculator",
+  "Parse, compare and bump versions; check simple npm ranges"
+ ],
+ "user-agent": [
+  "User-Agent & Browser Info",
+  "Parse a UA string and see this browser’s screen and capabilities"
+ ],
+ "unicode-inspector": [
+  "Unicode Character Inspector",
+  "Code point, UTF-8 / UTF-16 bytes and category of every character"
+ ],
+ "json-diff": [
+  "JSON Diff",
+  "Compare two JSON documents, ignoring key order"
+ ],
+ "jsonpath": [
+  "JSONPath Tester",
+  "Query JSON with $.store.book[*].title, recursive .. and filters"
+ ],
+ "business-documents": [
+  "Receipt, Quote, Credit Note & PO",
+  "Receipts, quotes/estimates, proforma invoices, credit notes and purchase orders"
+ ],
+ "image-converter": [
+  "Image Compressor & Converter",
+  "Compress and convert PNG, JPEG, WebP (and AVIF where supported) in batches"
+ ],
+ "image-resizer": [
+  "Image Resizer",
+  "Resize by pixels or percentage with aspect lock"
+ ],
+ "rotate-flip": [
+  "Rotate & Flip",
+  "Rotate by 90° steps or any angle, mirror horizontally or vertically"
+ ],
+ "image-cropper": [
+  "Image Cropper",
+  "Drag to crop, with aspect ratio presets and circle crop for avatars"
+ ],
+ "image-effects": [
+  "Image Filters & Effects",
+  "Brightness, contrast, saturation plus grayscale, sepia, duotone, sketch, emboss, pixelate…"
+ ],
+ "frame-corners": [
+  "Rounded Corners, Border & Frame",
+  "Round corners, crop to a circle, add padding, border and shadow"
+ ],
+ "screenshot-studio": [
+  "Screenshot Beautifier",
+  "Frame screenshots in a window with gradient background and shadow"
+ ],
+ "color-extractor": [
+  "Color Palette from Image",
+  "Pull the dominant colors out of a photo as a CSS-ready palette"
+ ],
+ "watermark": [
+  "Image Watermark",
+  "Stamp text once or tiled across an image"
+ ],
+ "meme-generator": [
+  "Meme & Caption Maker",
+  "Classic top and bottom text, or a clean caption bar"
+ ],
+ "remove-background": [
+  "Remove Solid Background",
+  "Make white, green-screen or any plain background transparent"
+ ],
+ "redact-image": [
+  "Blur, Pixelate & Redact",
+  "Hide faces, names and numbers by dragging over them"
+ ],
+ "image-combiner": [
+  "Combine & Stitch Images",
+  "Join images side by side, stacked, or in a grid"
+ ],
+ "image-splitter": [
+  "Image Splitter (Grid)",
+  "Cut an image into a grid of tiles, e.g. for Instagram"
+ ],
+ "placeholder-image": [
+  "Placeholder Image Generator",
+  "Dummy images of any size as PNG, JPEG, WebP or SVG"
+ ],
+ "image-ascii": [
+  "Image to ASCII Art",
+  "Turn a picture into text art"
+ ],
+ "favicon-generator": [
+  "Favicon Generator",
+  "favicon.ico, PNG icons and Apple touch icon from an image, letter or emoji"
+ ],
+ "image-info": [
+  "Image Info & Metadata Remover",
+  "Dimensions, aspect ratio, megapixels, EXIF presence; save a clean copy"
+ ],
+ "qr-generator": [
+  "QR Code Generator",
+  "QR codes for links, text, Wi-Fi, email or contacts, as PNG or SVG"
+ ],
+ "unit-converter": [
+  "Unit Converter",
+  "Length, mass, area, volume, speed, time, data, pressure, energy, temperature"
+ ],
+ "percentage-calculator": [
+  "Percentage Calculator",
+  "X% of Y, X is what % of Y, percentage change and increase/decrease"
+ ],
+ "compound-interest": [
+  "Compound Interest Calculator",
+  "Growth with regular contributions, year by year"
+ ],
+ "loan-calculator": [
+  "Loan & Mortgage Calculator",
+  "Monthly payment, total interest and amortization schedule"
+ ],
+ "date-calculator": [
+  "Date & Age Calculator",
+  "Days between dates, add or subtract days, exact age, business days"
+ ],
+ "bmi-calculator": [
+  "BMI Calculator",
+  "Body mass index in metric or imperial units"
+ ],
+ "random-picker": [
+  "Random Number & Picker",
+  "Random numbers, dice, coin flips, or pick winners from a list"
+ ],
+ "stopwatch-timer": [
+  "Stopwatch & Countdown",
+  "Stopwatch with laps and a countdown timer with alarm"
+ ],
+ "invoice-generator": [
+  "Invoice Generator",
+  "Create, save and print/PDF professional invoices"
+ ],
+ "vat-calculator": [
+  "VAT / Sales Tax Calculator",
+  "Add or remove tax from a price"
+ ],
+ "margin-calculator": [
+  "Profit Margin & Markup",
+  "Margin, markup and profit from cost and price, or price from target margin"
+ ],
+ "character-limits": [
+  "Social Character Counter",
+  "Check a post against every platform’s character limit"
+ ],
+ "utm-builder": [
+  "UTM Link Builder",
+  "Campaign URLs with utm_source, medium, campaign, term and content"
+ ],
+ "password-generator": [
+  "Password & Passphrase Generator",
+  "Strong random passwords or memorable passphrases, with entropy"
+ ],
+ "password-strength": [
+  "Password Strength Checker",
+  "Estimate entropy and crack time, spot common weaknesses (stays on your device)"
+ ],
+ "encrypt-text": [
+  "Encrypt / Decrypt Text",
+  "AES-256-GCM with a password (PBKDF2, 600k iterations)"
+ ],
+ "totp": [
+  "2FA Code Generator (TOTP)",
+  "Generate authenticator codes from a Base32 secret, or create a new secret"
+ ],
+ "secret-generator": [
+  "Secret Key & Random String",
+  "Random API keys and secrets as hex, Base64, Base64URL or alphanumeric"
+ ],
+ "text-redactor": [
+  "Text Redactor",
+  "Mask emails, phone numbers, card numbers, IPs and custom words before sharing"
+ ],
+ "file-inspector": [
+  "File Inspector",
+  "Real file type from magic bytes, size, SHA-256 and a hex preview"
+ ],
+ "file-compare": [
+  "Compare Two Files",
+  "Check whether two files are byte-identical via SHA-256"
+ ],
+ "audio-trimmer": [
+  "Audio Trimmer",
+  "See the waveform, cut a section and export it as WAV"
+ ],
+ "video-frames": [
+  "Video Frame Extractor",
+  "Grab still frames from a video as PNG or JPEG"
+ ],
+ "webcam-photo": [
+  "Webcam Photo",
+  "Take a photo with your camera, mirrored or not, and save it"
+ ],
+ "notes": [
+  "Notes",
+  "Markdown notes saved in this browser, with search, preview and export"
+ ],
+ "todo-list": [
+  "To-Do List",
+  "Tasks with priorities and due dates, saved in this browser"
+ ],
+ "kanban-board": [
+  "Kanban Board",
+  "Drag cards between columns; edit in place; saved in this browser"
+ ],
+ "habit-tracker": [
+  "Habit Tracker",
+  "Tick off daily habits and watch your streaks grow"
+ ],
+ "flashcards": [
+  "Flashcards",
+  "Make a deck from “term | definition” lines and study with flip cards"
+ ],
+ "typing-test": [
+  "Typing Speed Test",
+  "Measure words per minute and accuracy"
+ ],
+ "expense-splitter": [
+  "Expense Splitter",
+  "Split shared costs between friends and see who owes whom"
+ ],
+ "printable-calendar": [
+  "Printable Calendar",
+  "Month or year calendars as PNG, in your language, Monday or Sunday first"
+ ],
+ "dice-roller": [
+  "Dice Roller & Coin Flip",
+  "Roll any dice like 2d6+3 or 4d6kh3, flip coins, keep a history"
+ ],
+ "screen-test": [
+  "Screen Test (Dead Pixels)",
+  "Full-screen solid colors and gradients to spot dead or stuck pixels and banding"
+ ],
+ "text-to-speech": [
+  "Text to Speech",
+  "Read text aloud with your device’s voices; adjust speed and pitch"
+ ],
+ "sound-meter": [
+  "Sound Level Meter",
+  "Live microphone level (dBFS), peak and a scrolling history graph"
+ ],
+ "readability": [
+  "Readability & Keyword Density",
+  "Flesch, grade level, Gunning Fog, SMOG and the most-used words and phrases"
+ ],
+ "drawing-pad": [
+  "Drawing Pad & Signature",
+  "Sketch or sign with pen, highlighter and eraser; export a transparent PNG"
+ ],
+ "image-base64": [
+  "Image ⇄ Base64 Data URI",
+  "Turn an image into a data URI (with HTML/CSS snippets) or a data URI back into a file"
+ ],
+ "qr-scanner": [
+  "QR Code Scanner",
+  "Read QR codes (and barcodes where supported) from an image or a pasted screenshot"
+ ],
+ "gif-maker": [
+  "GIF Maker",
+  "Turn a set of images into an animated GIF with timing, size and looping"
+ ],
+ "clip-path": [
+  "CSS Clip-Path Generator",
+  "Drag points to shape images and boxes with clip-path polygons"
+ ],
+ "cubic-bezier": [
+  "Cubic Bézier Easing Editor",
+  "Design CSS timing functions and compare them against linear motion"
+ ],
+ "css-animation": [
+  "CSS Animation Generator",
+  "Pick keyframes, timing and repeat options; preview and copy the CSS"
+ ],
+ "flexbox-playground": [
+  "Flexbox Playground",
+  "Try every flex container option live and copy the CSS"
+ ],
+ "css-grid": [
+  "CSS Grid Generator",
+  "Build grid-template columns, rows and gaps visually, with spanning items"
+ ],
+ "font-preview": [
+  "Font Preview & Checker",
+  "Compare fonts installed on this device side by side with your own text"
+ ],
+ "sql-formatter": [
+  "SQL Formatter",
+  "Beautify or minify SQL queries with consistent keyword case"
+ ],
+ "xml-formatter": [
+  "XML & HTML Formatter",
+  "Pretty-print or minify XML and HTML, with XML validation"
+ ],
+ "json-to-types": [
+  "JSON to TypeScript, Go, Python & Schema",
+  "Generate interfaces, structs, dataclasses or a JSON Schema from sample JSON"
+ ],
+ "string-escape": [
+  "String Escape / Unescape",
+  "Escape text for JSON, JavaScript, HTML, URLs, SQL, regex, CSV, shell and Unicode"
+ ],
+ "keycode": [
+  "Keyboard Event Tester",
+  "Press any key to see event.key, code, keyCode, location and modifiers"
+ ],
+ "ip-tools": [
+  "IP Address Converter (IPv4 & IPv6)",
+  "Convert IPs to integer, hex and binary; expand or compress IPv6; check if an IP is in a CIDR range"
+ ],
+ "markdown-table": [
+  "Markdown Table Generator",
+  "Edit a table in a grid and export Markdown, HTML or CSV; import from CSV"
+ ],
+ "xml-json": [
+  "XML ⇄ JSON Converter",
+  "Convert XML to JSON (attributes as @name) and JSON back to XML"
+ ],
+ "classic-ciphers": [
+  "Classic Ciphers",
+  "Caesar, ROT13, ROT47, Atbash, Vigenère, A1Z26 and rail fence, with Caesar brute force"
+ ],
+ "key-pair": [
+  "Key Pair Generator",
+  "Generate RSA, ECDSA, ECDH or Ed25519 key pairs as PEM and JWK, locally"
+ ],
+ "checksum-verifier": [
+  "File Checksum Verifier",
+  "MD5, SHA-1, SHA-256, SHA-512 and CRC32 of files; paste an expected hash to verify a download"
+ ],
+ "merge-pdf": [
+  "Merge PDF",
+  "Combine multiple PDFs in any order"
+ ],
+ "split-pdf": [
+  "Split & Extract Pages",
+  "Extract page ranges into one PDF, or split every page / every N pages"
+ ],
+ "organize-pdf": [
+  "Organize Pages",
+  "Delete, reorder, reverse, duplicate or keep odd/even pages"
+ ],
+ "rotate-pdf": [
+  "Rotate Pages",
+  "Turn individual pages or the whole document"
+ ],
+ "page-numbers-pdf": [
+  "Add Page Numbers / Bates",
+  "Number pages with your format and position, or legal Bates numbering"
+ ],
+ "watermark-pdf": [
+  "Watermark PDF",
+  "Stamp text diagonally across every page"
+ ],
+ "metadata-pdf": [
+  "PDF Metadata Editor",
+  "View, edit or strip title, author, subject, keywords and producer"
+ ],
+ "images-to-pdf": [
+  "Images to PDF",
+  "Combine JPG, PNG or WebP images into a single PDF"
+ ],
+ "text-to-pdf": [
+  "Text / Markdown to PDF",
+  "Turn plain text into a clean, paginated PDF"
+ ],
+ "word-counter": [
+  "Word Counter & Text Analyzer",
+  "Words, characters, sentences, reading time and top words"
+ ],
+ "case-converter": [
+  "Case Converter",
+  "UPPER, lower, Title, Sentence, camelCase, snake_case and more"
+ ],
+ "text-cleaner": [
+  "Text Cleaner",
+  "Trim, dedupe, sort, shuffle, number and tidy lines"
+ ],
+ "find-replace": [
+  "Find & Replace",
+  "Replace text with plain or regex search"
+ ],
+ "extractor": [
+  "Extract URLs, Emails, Hashtags…",
+  "Pull links, emails, hashtags, mentions, numbers or phones out of text"
+ ],
+ "lorem-ipsum": [
+  "Lorem Ipsum Generator",
+  "Placeholder paragraphs, sentences or words"
+ ],
+ "markdown-editor": [
+  "Markdown Editor",
+  "Write Markdown with a live, sanitized preview; export HTML"
+ ],
+ "markdown-html": [
+  "Markdown ⇄ HTML",
+  "Convert Markdown to clean HTML, or HTML back to Markdown"
+ ],
+ "fancy-text": [
+  "Fancy Text Generator",
+  "Bold, italic, script, bubble, upside-down Unicode text that pastes anywhere"
+ ],
+ "slug-generator": [
+  "Slug Generator",
+  "Turn titles into clean URL slugs"
+ ],
+ "discount-calculator": [
+  "Discount Calculator",
+  "Sale price, savings and stacked discounts"
+ ],
+ "tip-split": [
+  "Tip & Split Bill",
+  "Tip and split the bill between people"
+ ],
+ "simple-interest": [
+  "Simple Interest",
+  "Interest on a principal without compounding"
+ ],
+ "cagr": [
+  "CAGR Calculator",
+  "Compound annual growth rate between two values"
+ ],
+ "rule-of-72": [
+  "Rule of 72",
+  "Years for an investment to double"
+ ],
+ "inflation": [
+  "Inflation Calculator",
+  "Future cost and purchasing power over time"
+ ],
+ "savings-goal": [
+  "Savings Goal Calculator",
+  "How long until you reach a savings target, or what to save per month"
+ ],
+ "sip-calculator": [
+  "SIP Calculator",
+  "Future value of a monthly investment plan"
+ ],
+ "unit-price": [
+  "Unit Price Comparison",
+  "Which pack is better value per gram, ml or piece"
+ ],
+ "fuel-cost": [
+  "Fuel Cost Calculator",
+  "Trip fuel cost from distance, consumption and price"
+ ],
+ "electricity-cost": [
+  "Electricity Cost Calculator",
+  "Running cost of a device per day, month and year"
+ ],
+ "running-pace": [
+  "Running Pace Calculator",
+  "Pace, speed and race-time predictions"
+ ],
+ "calorie-tdee": [
+  "Calorie Calculator (TDEE)",
+  "Daily calories to maintain, lose or gain weight"
+ ],
+ "aspect-ratio": [
+  "Aspect Ratio Calculator",
+  "Simplify a ratio and scale dimensions"
+ ],
+ "dpi-print-size": [
+  "DPI & Print Size",
+  "Pixels, inches and DPI for printing"
+ ],
+ "viewport-units": [
+  "Viewport Unit Calculator",
+  "vw, vh, vmin and vmax to pixels and back"
+ ],
+ "golden-ratio": [
+  "Golden Ratio & 8px Grid",
+  "Split a size by φ and snap values to a grid"
+ ],
+ "break-even": [
+  "Break-even Calculator",
+  "Units and revenue needed to cover costs"
+ ],
+ "roi-calculator": [
+  "ROI Calculator",
+  "Return on investment, with annualized return"
+ ],
+ "ad-metrics": [
+  "Ad Metrics: CTR, CPC, CPM, ROAS",
+  "Click-through, cost per click, cost per mille, conversion rate and ROAS"
+ ],
+ "commission": [
+  "Commission Calculator",
+  "Sales commission and total earnings"
+ ],
+ "salary-converter": [
+  "Hourly ↔ Annual Salary",
+  "Convert between hourly, daily, weekly, monthly and yearly pay"
+ ],
+ "freelance-rate": [
+  "Freelance Rate Calculator",
+  "Hourly and day rate from your income goal, costs and tax"
+ ],
+ "markup-calculator": [
+  "Markup Calculator",
+  "Selling price from cost and markup"
+ ],
+ "gcd-lcm": [
+  "GCD & LCM Calculator",
+  "Greatest common divisor and least common multiple of a list"
+ ],
+ "prime-checker": [
+  "Prime Number Checker",
+  "Is it prime? Prime factorization and the next prime"
+ ],
+ "factorial": [
+  "Factorial Calculator",
+  "Exact n! for large numbers, plus nPr and nCr"
+ ],
+ "quadratic": [
+  "Quadratic Equation Solver",
+  "Real and complex roots of ax² + bx + c = 0"
+ ],
+ "log-calculator": [
+  "Logarithm & Power Calculator",
+  "log in any base, ln, log₂, powers and nth roots"
+ ],
+ "fraction-calculator": [
+  "Fraction Calculator",
+  "Add, subtract, multiply and divide fractions"
+ ],
+ "ratio-proportion": [
+  "Ratio & Proportion",
+  "Solve a : b = c : x and simplify ratios"
+ ],
+ "weighted-average": [
+  "Weighted Average",
+  "Average where each value has a weight (e.g. grades)"
+ ],
+ "roman-numerals": [
+  "Roman Numeral Converter",
+  "Numbers to Roman numerals and back (1–3999)"
+ ],
+ "number-to-words": [
+  "Number to Words & Cheque Writer",
+  "Write numbers out in English, and money amounts for cheques"
+ ],
+ "week-number": [
+  "Week Number & Day of Year",
+  "ISO week number, day of year and week date range"
+ ],
+ "time-calculator": [
+  "Time & Duration Calculator",
+  "Add or subtract durations like 1:30:00 + 2:20:00"
+ ],
+ "sign-pdf": [
+  "Sign PDF",
+  "Draw, type or import your signature and place it on any page"
+ ],
+ "image-to-text": [
+  "Image to Text (OCR)",
+  "Read the text in photos, screenshots and scanned PDFs, without uploading them"
+ ],
+ "photo-cleaner": [
+  "Photo Cleaner (GPS & Metadata)",
+  "Remove location, camera, dates and hidden data from many photos at once, with no quality loss"
+ ],
+ "pdf-to-images": [
+  "PDF to Images",
+  "Save each page as a PNG or JPEG, at the resolution you choose"
+ ],
+ "compress-pdf": [
+  "Compress PDF",
+  "Make a PDF lighter by reducing its pictures; text stays sharp and selectable"
+ ],
+ "fill-pdf": [
+  "Fill PDF Form",
+  "Type into the fields of a PDF form, tick its boxes and save it"
+ ],
+ "redact-pdf": [
+  "Redact PDF",
+  "Black out names, IBANs or addresses so they are really gone, not just covered"
+ ]
+}

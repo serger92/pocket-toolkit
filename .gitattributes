@@ -1,0 +1,4 @@
+* text=auto
+lib/** -text linguist-vendored
+ocr/** -text linguist-vendored
+*.png binary

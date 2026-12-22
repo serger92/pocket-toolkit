@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Toolkit — private in-browser tools</title>
+<meta name="claude:search" content="A collection of over 200 free browser tools with a sidebar of categories and a searchable grid of cards, in 12 interface languages and a dozen color themes. Covers image editing, PDF merging, signing, form filling, compression and redaction, text recognition (OCR), photo metadata removal, CSV and JSON, developer formatters, text, color and CSS, calculators, invoices, passwords, file encryption, audio, plus notes, to-do lists and kanban boards. Everything runs on the device. Similar to an online utilities hub or Swiss-army-knife tool site.">
+
+<script src="js/csp.js?v=32"></script>
+<link rel="stylesheet" href="app.css?v=32">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/"><span class="logo">◆</span><span>Pocket Toolkit</span></a>
+    <button class="search-btn" id="openSearch"><span>⌕&nbsp; <span data-i18n="search"></span></span><kbd>⌘K</kbd></button>
+    <nav class="nav-main">
+      <a href="#/" data-nav="home"><span class="nav-ic">⌂</span><span class="lbl" data-i18n="home"></span></a>
+      <a href="#/favorites" data-nav="favorites"><span class="nav-ic">★</span><span class="lbl" data-i18n="favorites"></span></a>
+      <a href="#/recent" data-nav="recent"><span class="nav-ic">↺</span><span class="lbl" data-i18n="recent"></span></a>
+    </nav>
+    <div class="nav-label" data-i18n="categories"></div>
+    <nav class="nav-cats" id="navCats"></nav>
+    <div class="sidebar-foot"><div class="note"><span>🔒</span><span data-i18n="footer"></span></div></div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <div class="crumbs" id="crumbs"></div>
+      <div class="top-actions">
+        <span class="badge-local" data-i18n="local"></span>
+        <button class="icon-btn lang" id="langBtn" aria-label="Language">🌐 <span id="langCode">EN</span></button>
+        <button class="icon-btn" id="themeBtn" aria-label="Light or dark">◐</button>
+        <button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button>
+        <div class="pop" id="settingsPop" hidden></div>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<div class="palette" id="palette" hidden>
+  <div class="palette-box">
+    <input id="paletteInput" autocomplete="off">
+    <div id="paletteList" class="palette-list"></div>
+    <div class="palette-foot"><span><kbd>↑</kbd> <kbd>↓</kbd></span><span><kbd>↵</kbd></span><span><kbd>esc</kbd></span></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/i18n.js?v=32"></script>
+<script src="js/ui-tr.js?v=32"></script>
+<script src="js/i18n/ui-fr.js?v=32"></script>
+<script src="js/i18n/tools-fr.js?v=32"></script>
+<script src="js/i18n/tools-es.js?v=32"></script>
+<script src="js/i18n/tools-de.js?v=32"></script>
+<script src="js/i18n/tools-it.js?v=32"></script>
+<script src="js/i18n/tools-pt.js?v=32"></script>
+<script src="js/i18n/tools-nl.js?v=32"></script>
+<script src="js/i18n/tools-pl.js?v=32"></script>
+<script src="js/i18n/tools-ru.js?v=32"></script>
+<script src="js/i18n/tools-ja.js?v=32"></script>
+<script src="js/i18n/tools-zh.js?v=32"></script>
+<script src="js/i18n/tools-ar.js?v=32"></script>
+<script src="js/core.js?v=32"></script>
+<script src="js/heic.js?v=32"></script>
+<script src="js/send.js?v=32"></script>
+<script src="js/backup.js?v=32"></script>
+<script src="js/tools-text.js?v=32"></script>
+<script src="js/tools-dev.js?v=32"></script>
+<script src="js/tools-data.js?v=32"></script>
+<script src="js/tools-design.js?v=32"></script>
+<script src="js/tools-image.js?v=32"></script>
+<script src="js/tools-pdf.js?v=32"></script>
+<script src="js/tools-misc.js?v=32"></script>
+<script src="js/tools-calc.js?v=32"></script>
+<script src="js/tools-extra.js?v=32"></script>
+<script src="js/tools-new.js?v=32"></script>
+<script src="js/tools-new2.js?v=32"></script>
+<script src="js/tools-docs.js?v=32"></script>
+<script src="js/tools-pdf2.js?v=32"></script>
+<script src="js/offline.js?v=32"></script>
+<script src="js/app.js?v=32"></script>
+</body>
+</html>
