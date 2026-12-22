@@ -2,6 +2,8 @@
 
 Plus de 200 outils qui fonctionnent entièrement dans le navigateur : images, PDF, reconnaissance de texte, données, code, texte, design, calculs, sécurité, notes. Les fichiers traités ne quittent pas l'appareil.
 
+**Ouvrir l'application : <https://serger92.github.io/pocket-toolkit/>**
+
 - 214 outils, 13 catégories, 12 langues de menus (l'intérieur des outils est traduit en français seulement), 13 thèmes
 - Fonctionne hors ligne et s'installe comme une application
 - JavaScript simple : aucune compilation, aucune dépendance à installer
